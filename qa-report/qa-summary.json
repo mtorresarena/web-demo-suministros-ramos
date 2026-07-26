@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "company": "Suministros Y Uniformes Ramos, S.L.",
+  "marker": "SUMINISTROS-RAMOS-DEMO-20260726",
+  "site": "/root/repos/web-demo-suministros-ramos",
+  "port": 36351,
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "http": 200,
+      "overflow": false,
+      "offscreen": [],
+      "broken": [],
+      "lazy": [],
+      "videoCount": 0,
+      "placeholders": [],
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1024,
+      "http": 200,
+      "overflow": false,
+      "offscreen": [],
+      "broken": [],
+      "lazy": [],
+      "videoCount": 0,
+      "placeholders": [],
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "http": 200,
+      "overflow": false,
+      "offscreen": [],
+      "broken": [],
+      "lazy": [],
+      "videoCount": 0,
+      "placeholders": [],
+      "consoleErrors": [],
+      "failedRequests": []
+    }
+  ],
+  "screenshots": [
+    "/root/repos/web-demo-suministros-ramos/qa-report/review-desktop.png",
+    "/root/repos/web-demo-suministros-ramos/qa-report/review-tablet.png",
+    "/root/repos/web-demo-suministros-ramos/qa-report/review-mobile.png"
+  ],
+  "finished_at": "2026-07-26T18:30:39.910Z",
+  "next_step": "visual_review"
+}

@@ -1,0 +1,11 @@
+{
+  "usage": "Demo para la propia empresa; activos públicos de su web corporativa.",
+  "images": [
+    {"file":"assets/logo.jpg","source":"https://de.cdn-website.com/3a6ba34778944f5d8136e8045de3c03f/dms3rep/multi/Logotipo.jpg"},
+    {"file":"assets/hero-aeronautica.jpg","source":"https://de.cdn-website.com/3a6ba34778944f5d8136e8045de3c03f/dms3rep/multi/Suministros-industriales-aeronautica.jpg"},
+    {"file":"assets/personalizacion-img4902.jpg","source":"https://de.cdn-website.com/3a6ba34778944f5d8136e8045de3c03f/dms3rep/multi/IMG_4902.jpg"},
+    {"file":"assets/personalizacion-corona.jpeg","source":"https://de.cdn-website.com/3a6ba34778944f5d8136e8045de3c03f/dms3rep/multi/CORONA+ALBORNOZ+2.jpeg"},
+    {"file":"assets/personalizacion-bordado.jpeg","source":"https://de.cdn-website.com/3a6ba34778944f5d8136e8045de3c03f/dms3rep/multi/BORDADO+ESPALDA+ALBORNOZ.jpeg"},
+    {"file":"assets/ropa-laboral-img5634.jpg","source":"https://le-de.cdn-website.com/3a6ba34778944f5d8136e8045de3c03f/dms3rep/multi/opt/IMG_5634-1920w.jpg"}
+  ]
+}

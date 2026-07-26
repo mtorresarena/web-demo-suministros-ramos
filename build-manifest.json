@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "job": "suministros-ramos",
+  "status": "complete",
+  "completed_at": "2026-07-26T18:24:13Z",
+  "canonical_manifest": "/root/campaign/jobs/suministros-ramos/company-manifest.json",
+  "assets_expected": 6,
+  "assets_copied": 6,
+  "checkpoints": [
+    {"name":"tests_created","status":"complete"},
+    {"name":"red_test_observed","status":"complete"},
+    {"name":"assets_copied_and_verified","status":"complete"},
+    {"name":"landing_created","status":"complete"},
+    {"name":"final_test","status":"complete","result":"5 tests passed"}
+  ],
+  "next_step": null
+}
